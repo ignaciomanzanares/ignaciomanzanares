@@ -8,4 +8,4 @@ Me interesa el cruce entre ciencia de datos y sistemas financieros: modelos de c
 
 **Actualmente:** buscando una oportunidad part-time en data science o desarrollo.
 
-📫 ignacio.manzanares00@gmail.com · [LinkedIn](https://linkedin.com/in/ignacio-manzanares-18b013323)
+📫 ignacio.manzanares00@gmail.com · [LinkedIn](https://linkedin.com/in/ignacio-manzanares)
